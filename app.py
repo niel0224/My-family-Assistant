@@ -32,19 +32,33 @@ logging.basicConfig(
 )
 logger = logging.getLogger("my_family_assistant")
 
-app = Flask(__name__)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+app = Flask(
+    __name__,
+    template_folder=os.path.join(BASE_DIR, "templates"),
+    static_folder=os.path.join(BASE_DIR, "static"),
+)
 app.config["JSON_AS_ASCII"] = False
 app.config["TEMPLATES_AUTO_RELOAD"] = True
 
 # Load and preprocess local data on startup
-logger.info("[SERVER] Initializing local public datasets...")
-DATA_STORE = process_all_data()
-PANEL_DF = DATA_STORE["panel"]
-YOUTH_20_34_DF = DATA_STORE["youth_20_34"]
-YOUTH_19_34_DF = DATA_STORE["youth_19_34"]
-NAT_INC_CH_DF = DATA_STORE["national_income_children"]
-METADATA = DATA_STORE["metadata"]
-logger.info("[SERVER] Initialization complete: %d regions loaded", len(METADATA.get("regions", [])))
+STARTUP_ERROR = None
+try:
+    logger.info("[SERVER] Initializing local public datasets...")
+    DATA_STORE = process_all_data()
+    PANEL_DF = DATA_STORE["panel"]
+    YOUTH_20_34_DF = DATA_STORE["youth_20_34"]
+    YOUTH_19_34_DF = DATA_STORE["youth_19_34"]
+    NAT_INC_CH_DF = DATA_STORE["national_income_children"]
+    METADATA = DATA_STORE["metadata"]
+    logger.info("[SERVER] Initialization complete: %d regions loaded", len(METADATA.get("regions", [])))
+except Exception as exc:
+    import traceback
+    STARTUP_ERROR = traceback.format_exc()
+    logger.error("[ERROR] Startup data load failed: %s", exc)
+    DATA_STORE = {}
+    PANEL_DF = YOUTH_20_34_DF = YOUTH_19_34_DF = NAT_INC_CH_DF = None
+    METADATA = {"regions": STANDARD_SIDO_LIST}
 
 
 def _api_ok(data: dict[str, Any], status: int = 200):
@@ -66,9 +80,10 @@ def health():
     return _api_ok(
         {
             "server": "running",
-            "data_loaded": not PANEL_DF.empty,
+            "startup_error": STARTUP_ERROR,
+            "data_loaded": PANEL_DF is not None and not PANEL_DF.empty,
             "region_count": len(METADATA.get("regions", [])),
-            "panel_rows": int(len(PANEL_DF)),
+            "panel_rows": int(len(PANEL_DF)) if PANEL_DF is not None else 0,
             "has_geojson": METADATA.get("has_geojson", False),
         }
     )
