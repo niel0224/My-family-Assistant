@@ -765,7 +765,8 @@ def _parse_mohw_medical_csv() -> tuple[pd.DataFrame, RawFileMeta | None]:
 
 
 def scan_geo_files() -> list[dict[str, Any]]:
-    os.makedirs(GEO_DIR, exist_ok=True)
+    if not os.path.isdir(GEO_DIR):
+        return []
     results = []
     for gf in sorted(glob.glob(os.path.join(GEO_DIR, "*"))):
         if gf.lower().endswith((".geojson", ".json")):
