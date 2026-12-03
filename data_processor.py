@@ -26,7 +26,8 @@ logger = logging.getLogger("my_family_assistant")
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RAW_DIR = os.path.join(BASE_DIR, "data", "raw")
 GEO_DIR = os.path.join(BASE_DIR, "data", "geo")
-PROCESSED_DIR = os.path.join(BASE_DIR, "data", "processed")
+IS_VERCEL = bool(os.environ.get("VERCEL"))
+PROCESSED_DIR = "/tmp/processed" if IS_VERCEL else os.path.join(BASE_DIR, "data", "processed")
 DATA_SOURCES_PATH = os.path.join(BASE_DIR, "data", "data_sources.md")
 
 STANDARD_SIDO_LIST = [
@@ -907,8 +908,12 @@ def process_all_data(force: bool = False) -> dict[str, Any]:
     df_inc_ch.to_csv(os.path.join(PROCESSED_DIR, "national_income_children.csv"), index=False, encoding="utf-8-sig")
 
     geo_files = scan_geo_files()
-    with open(DATA_SOURCES_PATH, "w", encoding="utf-8") as f:
-        f.write(build_data_sources_md(metas, geo_files, panel))
+    if not IS_VERCEL:
+        try:
+            with open(DATA_SOURCES_PATH, "w", encoding="utf-8") as f:
+                f.write(build_data_sources_md(metas, geo_files, panel))
+        except OSError as exc:
+            logger.warning("[DATA] Skipping data_sources.md write on read-only FS: %s", exc)
 
     metadata = {
         "generated_at": datetime.now().isoformat(),

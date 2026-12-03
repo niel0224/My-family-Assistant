@@ -11,7 +11,6 @@ from typing import Any
 
 import numpy as np
 import pandas as pd
-from scipy import stats
 
 logger = logging.getLogger("my_family_assistant")
 
@@ -499,6 +498,43 @@ def recommend_regions(panel_df: pd.DataFrame, params: dict[str, Any]) -> dict[st
     })
 
 
+def _betacf(a: float, b: float, x: float) -> float:
+    """Continued fraction for incomplete beta function."""
+    am, bm, az = 1.0, 1.0, 1.0
+    qab, qap, qam = a + b, a + 1.0, a - 1.0
+    bz = 1.0 - qab * x / qap
+    for m in range(1, 200):
+        em = float(m)
+        tem = em + em
+        d = em * (b - em) * x / ((qam + tem) * (a + tem))
+        ap = az + d * am
+        bp = bz + d * bm
+        d = -(a + em) * (qab + em) * x / ((a + tem) * (qap + tem))
+        app = ap + d * az
+        bpp = bp + d * bz
+        aold = az
+        am, bm, az, bz = ap / bpp, bp / bpp, app / bpp, 1.0
+        if abs(az - aold) < 3e-12 * abs(az):
+            return az
+    return az
+
+
+def _student_t_two_tailed_p(r: float, n: int) -> float:
+    """Exact two-tailed p-value for correlation r with df = n - 2."""
+    if n <= 2:
+        return 1.0
+    if abs(r) >= 1.0 - 1e-12:
+        return 0.0
+    df = n - 2
+    t2 = (r * r * df) / max(1e-15, 1.0 - r * r)
+    x = df / (df + t2)
+    a, b = df / 2.0, 0.5
+    bt = math.exp(math.lgamma(a + b) - math.lgamma(a) - math.lgamma(b) + a * math.log(x) + b * math.log(1.0 - x))
+    if x < (a + 1.0) / (a + b + 2.0):
+        return max(0.0, min(1.0, bt * _betacf(a, b, x) / a))
+    return max(0.0, min(1.0, 1.0 - bt * _betacf(b, a, 1.0 - x) / b))
+
+
 def compute_correlation(panel_df: pd.DataFrame, x_col: str, y_col: str, year: str = "2024") -> dict[str, Any]:
     df_yr = panel_df[panel_df["year"].astype(str) == str(year)].copy()
     if x_col not in df_yr.columns or y_col not in df_yr.columns:
@@ -507,9 +543,12 @@ def compute_correlation(panel_df: pd.DataFrame, x_col: str, y_col: str, year: st
     n = len(sub)
     if n < 3:
         return {"error": f"상관관계 분석을 위한 유효 표본 수({n})가 부족합니다."}
-    x, y = sub[x_col].astype(float).values, sub[y_col].astype(float).values
-    pr, pp = stats.pearsonr(x, y)
-    sr, sp = stats.spearmanr(x, y)
+    xs = sub[x_col].astype(float)
+    ys = sub[y_col].astype(float)
+    pr = float(xs.corr(ys, method="pearson"))
+    sr = float(xs.corr(ys, method="spearman"))
+    pp = _student_t_two_tailed_p(pr, n)
+    sp = _student_t_two_tailed_p(sr, n)
     return clean_json({
         "year": str(year), "x_col": x_col, "y_col": y_col, "n": n, "geo_unit": "전국 17개 시도",
         "pearson_r": float(pr), "pearson_p": float(pp), "spearman_rho": float(sr), "spearman_p": float(sp),
