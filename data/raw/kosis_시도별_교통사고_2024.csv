@@ -1,0 +1,664 @@
+﻿C1_OBJ_NM,C2_NM,DT,C2,C1,PRD_SE,UNIT_NM_ENG,ITM_ID,TBL_ID,ITM_NM,TBL_NM,PRD_DE,LST_CHN_DE,C1_NM_ENG,C1_NM,UNIT_NM,ITM_NM_ENG,C2_OBJ_NM_ENG,C2_NM_ENG,ORG_ID,C1_OBJ_NM_ENG,C2_OBJ_NM
+시도별,전체,33465,13102112880M00,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,212,13102112880M00,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,44327,13102112880M00,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,2588,13102112880M01,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,13,13102112880M01,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,3473,13102112880M01,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,2322,13102112880M02,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,12,13102112880M02,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,3160,13102112880M02,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,2704,13102112880M03,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,17,13102112880M03,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,3660,13102112880M03,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,2739,13102112880M04,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,21,13102112880M04,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,3664,13102112880M04,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,2920,13102112880M05,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,22,13102112880M05,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,3859,13102112880M05,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,2976,13102112880M06,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,13,13102112880M06,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,3943,13102112880M06,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,2766,13102112880M07,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,23,13102112880M07,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,3632,13102112880M07,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,2925,13102112880M08,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,21,13102112880M08,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,3798,13102112880M08,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,2839,13102112880M09,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,17,13102112880M09,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,3693,13102112880M09,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,3094,13102112880M10,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,16,13102112880M10,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,4129,13102112880M10,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,2929,13102112880M11,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,19,13102112880M11,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,3818,13102112880M11,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,2663,13102112880M12,13102112880MOTA.1100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Seoul,서울,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,18,13102112880M12,13102112880MOTA.1100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,3498,13102112880M12,13102112880MOTA.1100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Seoul,서울,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,11255,13102112880M00,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,102,13102112880M00,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,15172,13102112880M00,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,835,13102112880M01,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,7,13102112880M01,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,1102,13102112880M01,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,857,13102112880M02,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,10,13102112880M02,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,1163,13102112880M02,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,901,13102112880M03,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,12,13102112880M03,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,1200,13102112880M03,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,969,13102112880M04,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,7,13102112880M04,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,1350,13102112880M04,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,1006,13102112880M05,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,8,13102112880M05,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,1362,13102112880M05,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,919,13102112880M06,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,4,13102112880M06,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,1294,13102112880M06,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,961,13102112880M07,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,4,13102112880M07,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,1268,13102112880M07,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,980,13102112880M08,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,9,13102112880M08,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,1356,13102112880M08,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,1003,13102112880M09,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,10,13102112880M09,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,1375,13102112880M09,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,963,13102112880M10,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,12,13102112880M10,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,1285,13102112880M10,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,981,13102112880M11,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,12,13102112880M11,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,1252,13102112880M11,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,880,13102112880M12,13102112880MOTA.1200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Busan,부산,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,7,13102112880M12,13102112880MOTA.1200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,1165,13102112880M12,13102112880MOTA.1200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Busan,부산,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,52175,13102112880M00,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,472,13102112880M00,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,76407,13102112880M00,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,4244,13102112880M01,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,43,13102112880M01,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,6300,13102112880M01,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,3653,13102112880M02,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,25,13102112880M02,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,5510,13102112880M02,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,4107,13102112880M03,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,30,13102112880M03,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,5977,13102112880M03,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,4358,13102112880M04,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,41,13102112880M04,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,6404,13102112880M04,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,4618,13102112880M05,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,45,13102112880M05,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,6864,13102112880M05,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,4421,13102112880M06,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,34,13102112880M06,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,6465,13102112880M06,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,4252,13102112880M07,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,37,13102112880M07,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,6170,13102112880M07,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,4442,13102112880M08,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,46,13102112880M08,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,6552,13102112880M08,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,4407,13102112880M09,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,45,13102112880M09,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,6364,13102112880M09,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,4771,13102112880M10,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,45,13102112880M10,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,6922,13102112880M10,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,4719,13102112880M11,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,38,13102112880M11,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,6916,13102112880M11,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,4183,13102112880M12,13102112880MOTA.1300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,43,13102112880M12,13102112880MOTA.1300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,5963,13102112880M12,13102112880MOTA.1300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeonggi-do,경기,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,5930,13102112880M00,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,121,13102112880M00,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,9246,13102112880M00,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,401,13102112880M01,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,6,13102112880M01,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,627,13102112880M01,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,392,13102112880M02,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,10,13102112880M02,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,597,13102112880M02,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,441,13102112880M03,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,9,13102112880M03,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,646,13102112880M03,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,487,13102112880M04,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,9,13102112880M04,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,711,13102112880M04,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,553,13102112880M05,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,14,13102112880M05,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,819,13102112880M05,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,488,13102112880M06,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,8,13102112880M06,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,848,13102112880M06,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,528,13102112880M07,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,12,13102112880M07,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,838,13102112880M07,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,615,13102112880M08,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,17,13102112880M08,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,1007,13102112880M08,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,524,13102112880M09,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,11,13102112880M09,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,845,13102112880M09,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,558,13102112880M10,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,11,13102112880M10,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,880,13102112880M10,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,500,13102112880M11,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,7,13102112880M11,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,759,13102112880M11,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,443,13102112880M12,13102112880MOTA.1400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,7,13102112880M12,13102112880MOTA.1400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,669,13102112880M12,13102112880MOTA.1400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gangwon-do,강원,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,7989,13102112880M00,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,144,13102112880M00,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,11848,13102112880M00,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,565,13102112880M01,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,12,13102112880M01,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,810,13102112880M01,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,572,13102112880M02,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,8,13102112880M02,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,876,13102112880M02,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,591,13102112880M03,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,11,13102112880M03,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,855,13102112880M03,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,692,13102112880M04,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,6,13102112880M04,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,1017,13102112880M04,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,757,13102112880M05,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,17,13102112880M05,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,1145,13102112880M05,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,754,13102112880M06,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,19,13102112880M06,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,1118,13102112880M06,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,641,13102112880M07,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,14,13102112880M07,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,977,13102112880M07,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,690,13102112880M08,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,17,13102112880M08,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,1061,13102112880M08,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,659,13102112880M09,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,16,13102112880M09,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,966,13102112880M09,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,746,13102112880M10,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,7,13102112880M10,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,1120,13102112880M10,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,691,13102112880M11,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,8,13102112880M11,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,1002,13102112880M11,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,631,13102112880M12,13102112880MOTA.1500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,9,13102112880M12,13102112880MOTA.1500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,901,13102112880M12,13102112880MOTA.1500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongbuk-do,충북,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,8896,13102112880M00,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,233,13102112880M00,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,12806,13102112880M00,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,630,13102112880M01,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,16,13102112880M01,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,930,13102112880M01,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,579,13102112880M02,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,13,13102112880M02,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,843,13102112880M02,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,719,13102112880M03,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,17,13102112880M03,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,1106,13102112880M03,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,725,13102112880M04,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,16,13102112880M04,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,1075,13102112880M04,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,829,13102112880M05,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,22,13102112880M05,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,1212,13102112880M05,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,782,13102112880M06,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,23,13102112880M06,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,1069,13102112880M06,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,715,13102112880M07,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,12,13102112880M07,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,1073,13102112880M07,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,744,13102112880M08,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,15,13102112880M08,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,1077,13102112880M08,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,822,13102112880M09,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,27,13102112880M09,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,1166,13102112880M09,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,838,13102112880M10,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,23,13102112880M10,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,1209,13102112880M10,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,815,13102112880M11,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,32,13102112880M11,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,1137,13102112880M11,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,698,13102112880M12,13102112880MOTA.1600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,17,13102112880M12,13102112880MOTA.1600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,909,13102112880M12,13102112880MOTA.1600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Chungcheongnam-do,충남,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,5841,13102112880M00,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,174,13102112880M00,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,8487,13102112880M00,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,443,13102112880M01,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,13,13102112880M01,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,637,13102112880M01,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,413,13102112880M02,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,11,13102112880M02,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,617,13102112880M02,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,508,13102112880M03,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,12,13102112880M03,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,757,13102112880M03,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,489,13102112880M04,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,11,13102112880M04,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,678,13102112880M04,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,587,13102112880M05,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,19,13102112880M05,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,844,13102112880M05,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,475,13102112880M06,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,26,13102112880M06,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,666,13102112880M06,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,458,13102112880M07,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,8,13102112880M07,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,682,13102112880M07,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,497,13102112880M08,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,15,13102112880M08,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,756,13102112880M08,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,511,13102112880M09,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,18,13102112880M09,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,765,13102112880M09,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,499,13102112880M10,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,14,13102112880M10,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,724,13102112880M10,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,523,13102112880M11,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,15,13102112880M11,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,733,13102112880M11,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,438,13102112880M12,13102112880MOTA.1700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,12,13102112880M12,13102112880MOTA.1700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,628,13102112880M12,13102112880MOTA.1700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollabuk-do,전북,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,8213,13102112880M00,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,201,13102112880M00,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,12406,13102112880M00,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,607,13102112880M01,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,14,13102112880M01,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,898,13102112880M01,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,591,13102112880M02,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,16,13102112880M02,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,907,13102112880M02,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,677,13102112880M03,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,11,13102112880M03,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,1047,13102112880M03,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,707,13102112880M04,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,22,13102112880M04,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,1076,13102112880M04,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,711,13102112880M05,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,14,13102112880M05,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,1111,13102112880M05,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,701,13102112880M06,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,11,13102112880M06,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,1015,13102112880M06,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,712,13102112880M07,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,10,13102112880M07,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,1036,13102112880M07,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,705,13102112880M08,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,24,13102112880M08,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,1096,13102112880M08,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,733,13102112880M09,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,24,13102112880M09,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,1152,13102112880M09,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,737,13102112880M10,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,24,13102112880M10,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,1054,13102112880M10,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,711,13102112880M11,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,14,13102112880M11,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,1115,13102112880M11,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,621,13102112880M12,13102112880MOTA.1800,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,17,13102112880M12,13102112880MOTA.1800,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,899,13102112880M12,13102112880MOTA.1800,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeollanam-do,전남,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,10403,13102112880M00,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,264,13102112880M00,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,14801,13102112880M00,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,791,13102112880M01,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,22,13102112880M01,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,1138,13102112880M01,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,684,13102112880M02,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,16,13102112880M02,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,1004,13102112880M02,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,784,13102112880M03,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,11,13102112880M03,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,1089,13102112880M03,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,863,13102112880M04,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,16,13102112880M04,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,1188,13102112880M04,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,950,13102112880M05,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,19,13102112880M05,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,1374,13102112880M05,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,906,13102112880M06,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,33,13102112880M06,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,1232,13102112880M06,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,850,13102112880M07,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,25,13102112880M07,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,1231,13102112880M07,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,975,13102112880M08,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,27,13102112880M08,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,1402,13102112880M08,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,921,13102112880M09,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,18,13102112880M09,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,1387,13102112880M09,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,952,13102112880M10,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,23,13102112880M10,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,1325,13102112880M10,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,922,13102112880M11,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,29,13102112880M11,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,1284,13102112880M11,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,805,13102112880M12,13102112880MOTA.1900,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,25,13102112880M12,13102112880MOTA.1900,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,1147,13102112880M12,13102112880MOTA.1900,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangbuk-do,경북,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,10703,13102112880M00,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,233,13102112880M00,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,14557,13102112880M00,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,866,13102112880M01,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,22,13102112880M01,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,1163,13102112880M01,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,783,13102112880M02,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,19,13102112880M02,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,1032,13102112880M02,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,870,13102112880M03,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,13,13102112880M03,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,1167,13102112880M03,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,898,13102112880M04,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,23,13102112880M04,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,1220,13102112880M04,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,917,13102112880M05,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,18,13102112880M05,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,1239,13102112880M05,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,874,13102112880M06,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,15,13102112880M06,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,1196,13102112880M06,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,851,13102112880M07,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,21,13102112880M07,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,1169,13102112880M07,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,936,13102112880M08,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,21,13102112880M08,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,1406,13102112880M08,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,873,13102112880M09,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,27,13102112880M09,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,1194,13102112880M09,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,961,13102112880M10,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,16,13102112880M10,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,1275,13102112880M10,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,971,13102112880M11,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,20,13102112880M11,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,1319,13102112880M11,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,903,13102112880M12,13102112880MOTA.2000,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,18,13102112880M12,13102112880MOTA.2000,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,1177,13102112880M12,13102112880MOTA.2000,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gyeongsangnam-do,경남,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,3963,13102112880M00,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,48,13102112880M00,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,5744,13102112880M00,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,333,13102112880M01,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,4,13102112880M01,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,486,13102112880M01,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,270,13102112880M02,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,5,13102112880M02,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,410,13102112880M02,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,357,13102112880M03,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,5,13102112880M03,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,509,13102112880M03,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,302,13102112880M04,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,1,13102112880M04,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,453,13102112880M04,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,347,13102112880M05,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,4,13102112880M05,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,513,13102112880M05,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,325,13102112880M06,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,3,13102112880M06,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,449,13102112880M06,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,348,13102112880M07,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,1,13102112880M07,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,517,13102112880M07,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,357,13102112880M08,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,4,13102112880M08,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,544,13102112880M08,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,357,13102112880M09,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,7,13102112880M09,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,513,13102112880M09,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,320,13102112880M10,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,4,13102112880M10,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,452,13102112880M10,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,339,13102112880M11,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,5,13102112880M11,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,474,13102112880M11,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,308,13102112880M12,13102112880MOTA.2100,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,5,13102112880M12,13102112880MOTA.2100,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,424,13102112880M12,13102112880MOTA.2100,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Jeju-do,제주,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,10222,13102112880M00,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,89,13102112880M00,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,14229,13102112880M00,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,812,13102112880M01,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,6,13102112880M01,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,1159,13102112880M01,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,746,13102112880M02,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,5,13102112880M02,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,1027,13102112880M02,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,802,13102112880M03,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,9,13102112880M03,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,1106,13102112880M03,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,821,13102112880M04,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,7,13102112880M04,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,1146,13102112880M04,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,864,13102112880M05,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,5,13102112880M05,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,1255,13102112880M05,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,840,13102112880M06,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,8,13102112880M06,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,1137,13102112880M06,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,888,13102112880M07,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,5,13102112880M07,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,1232,13102112880M07,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,856,13102112880M08,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,6,13102112880M08,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,1168,13102112880M08,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,894,13102112880M09,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,14,13102112880M09,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,1254,13102112880M09,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,902,13102112880M10,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,6,13102112880M10,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,1269,13102112880M10,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,920,13102112880M11,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,11,13102112880M11,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,1251,13102112880M11,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,877,13102112880M12,13102112880MOTA.2200,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daegu,대구,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,7,13102112880M12,13102112880MOTA.2200,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,1225,13102112880M12,13102112880MOTA.2200,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daegu,대구,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,8089,13102112880M00,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,87,13102112880M00,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,10768,13102112880M00,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,579,13102112880M01,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,3,13102112880M01,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,795,13102112880M01,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,575,13102112880M02,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,6,13102112880M02,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,786,13102112880M02,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,648,13102112880M03,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,8,13102112880M03,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,854,13102112880M03,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,661,13102112880M04,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,4,13102112880M04,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,884,13102112880M04,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,719,13102112880M05,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,7,13102112880M05,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,980,13102112880M05,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,664,13102112880M06,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,13,13102112880M06,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,890,13102112880M06,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,659,13102112880M07,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,9,13102112880M07,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,896,13102112880M07,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,670,13102112880M08,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,8,13102112880M08,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,903,13102112880M08,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,790,13102112880M09,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,8,13102112880M09,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,988,13102112880M09,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,727,13102112880M10,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,11,13102112880M10,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,972,13102112880M10,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,729,13102112880M11,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,4,13102112880M11,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,959,13102112880M11,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,668,13102112880M12,13102112880MOTA.2300,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Incheon,인천,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,6,13102112880M12,13102112880MOTA.2300,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,861,13102112880M12,13102112880MOTA.2300,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Incheon,인천,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,6908,13102112880M00,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,41,13102112880M00,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,10283,13102112880M00,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,521,13102112880M01,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,2,13102112880M01,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,802,13102112880M01,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,505,13102112880M02,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,3,13102112880M02,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,767,13102112880M02,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,587,13102112880M03,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,2,13102112880M03,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,870,13102112880M03,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,560,13102112880M04,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,4,13102112880M04,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,847,13102112880M04,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,687,13102112880M05,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,6,13102112880M05,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,1045,13102112880M05,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,524,13102112880M06,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,0,13102112880M06,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,801,13102112880M06,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,594,13102112880M07,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,7,13102112880M07,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,845,13102112880M07,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,587,13102112880M08,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,5,13102112880M08,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,853,13102112880M08,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,575,13102112880M09,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,3,13102112880M09,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,843,13102112880M09,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,586,13102112880M10,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,4,13102112880M10,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,874,13102112880M10,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,603,13102112880M11,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,2,13102112880M11,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,867,13102112880M11,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,579,13102112880M12,13102112880MOTA.2400,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,3,13102112880M12,13102112880MOTA.2400,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,869,13102112880M12,13102112880MOTA.2400,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Gwangju,광주,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,7490,13102112880M00,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,41,13102112880M00,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,10688,13102112880M00,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,544,13102112880M01,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,3,13102112880M01,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,767,13102112880M01,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,547,13102112880M02,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,2,13102112880M02,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,758,13102112880M02,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,653,13102112880M03,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,2,13102112880M03,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,982,13102112880M03,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,613,13102112880M04,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,4,13102112880M04,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,856,13102112880M04,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,689,13102112880M05,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,6,13102112880M05,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,980,13102112880M05,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,629,13102112880M06,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,3,13102112880M06,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,897,13102112880M06,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,618,13102112880M07,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,3,13102112880M07,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,845,13102112880M07,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,655,13102112880M08,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,1,13102112880M08,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,948,13102112880M08,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,650,13102112880M09,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,5,13102112880M09,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,984,13102112880M09,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,662,13102112880M10,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,1,13102112880M10,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,950,13102112880M10,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,653,13102112880M11,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,4,13102112880M11,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,918,13102112880M11,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,577,13102112880M12,13102112880MOTA.2500,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,7,13102112880M12,13102112880MOTA.2500,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,803,13102112880M12,13102112880MOTA.2500,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Daejeon,대전,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,3576,13102112880M00,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,52,13102112880M00,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,4904,13102112880M00,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,268,13102112880M01,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,2,13102112880M01,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,355,13102112880M01,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,270,13102112880M02,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,4,13102112880M02,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,373,13102112880M02,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,291,13102112880M03,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,3,13102112880M03,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,407,13102112880M03,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,316,13102112880M04,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,4,13102112880M04,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,428,13102112880M04,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,327,13102112880M05,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,2,13102112880M05,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,454,13102112880M05,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,320,13102112880M06,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,3,13102112880M06,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,463,13102112880M06,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,317,13102112880M07,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,5,13102112880M07,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,428,13102112880M07,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,258,13102112880M08,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,5,13102112880M08,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,406,13102112880M08,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,295,13102112880M09,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,4,13102112880M09,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,397,13102112880M09,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,300,13102112880M10,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,8,13102112880M10,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,384,13102112880M10,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,313,13102112880M11,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,7,13102112880M11,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,432,13102112880M11,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,301,13102112880M12,13102112880MOTA.2600,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,5,13102112880M12,13102112880MOTA.2600,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,377,13102112880M12,13102112880MOTA.2600,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Ulsan,울산,명,Number of The Injured,By Month,December,132,By Sido,월별
+시도별,전체,1231,13102112880M00,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,Total,132,By Sido,월별
+시도별,전체,7,13102112880M00,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,Total,132,By Sido,월별
+시도별,전체,1809,13102112880M00,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,Total,132,By Sido,월별
+시도별,1월,102,13102112880M01,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,January,132,By Sido,월별
+시도별,1월,0,13102112880M01,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,January,132,By Sido,월별
+시도별,1월,151,13102112880M01,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,January,132,By Sido,월별
+시도별,2월,77,13102112880M02,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,February,132,By Sido,월별
+시도별,2월,0,13102112880M02,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,February,132,By Sido,월별
+시도별,2월,114,13102112880M02,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,February,132,By Sido,월별
+시도별,3월,98,13102112880M03,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,March,132,By Sido,월별
+시도별,3월,0,13102112880M03,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,March,132,By Sido,월별
+시도별,3월,141,13102112880M03,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,March,132,By Sido,월별
+시도별,4월,100,13102112880M04,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,April,132,By Sido,월별
+시도별,4월,1,13102112880M04,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,April,132,By Sido,월별
+시도별,4월,141,13102112880M04,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,April,132,By Sido,월별
+시도별,5월,124,13102112880M05,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,May,132,By Sido,월별
+시도별,5월,1,13102112880M05,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,May,132,By Sido,월별
+시도별,5월,182,13102112880M05,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,May,132,By Sido,월별
+시도별,6월,92,13102112880M06,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,June,132,By Sido,월별
+시도별,6월,1,13102112880M06,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,June,132,By Sido,월별
+시도별,6월,136,13102112880M06,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,June,132,By Sido,월별
+시도별,7월,94,13102112880M07,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,July,132,By Sido,월별
+시도별,7월,1,13102112880M07,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,July,132,By Sido,월별
+시도별,7월,141,13102112880M07,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,July,132,By Sido,월별
+시도별,8월,108,13102112880M08,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,August,132,By Sido,월별
+시도별,8월,0,13102112880M08,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,August,132,By Sido,월별
+시도별,8월,168,13102112880M08,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,August,132,By Sido,월별
+시도별,9월,103,13102112880M09,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,September,132,By Sido,월별
+시도별,9월,0,13102112880M09,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,September,132,By Sido,월별
+시도별,9월,163,13102112880M09,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,September,132,By Sido,월별
+시도별,10월,104,13102112880M10,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,October,132,By Sido,월별
+시도별,10월,0,13102112880M10,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,October,132,By Sido,월별
+시도별,10월,159,13102112880M10,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,October,132,By Sido,월별
+시도별,11월,136,13102112880M11,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,November,132,By Sido,월별
+시도별,11월,2,13102112880M11,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,November,132,By Sido,월별
+시도별,11월,178,13102112880M11,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,November,132,By Sido,월별
+시도별,12월,93,13102112880M12,13102112880MOTA.2700,A,Case,13103112880NO_ACCI,DT_V_MOTA_016,사고건수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,건,Number of accident,By Month,December,132,By Sido,월별
+시도별,12월,1,13102112880M12,13102112880MOTA.2700,A,Person,13103112880NO_DEATH,DT_V_MOTA_016,사망자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of Deaths,By Month,December,132,By Sido,월별
+시도별,12월,135,13102112880M12,13102112880MOTA.2700,A,Person,13103112880NO_WOUND,DT_V_MOTA_016,부상자수,시도별 교통사고,2024,2026-10-01,Sejong-si,세종,명,Number of The Injured,By Month,December,132,By Sido,월별
